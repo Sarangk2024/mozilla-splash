@@ -2,7 +2,7 @@
 
 A fun and simple splash page about **Mozilla** and **Firefox**, built with HTML, CSS, and a touch of media magic.
 
-![Firefox Logo](img/firefox.svg)
+!
 
 ## 📖 About the Project
 This project is a beginner-friendly web page showcasing:
@@ -28,7 +28,7 @@ It’s part of my learning journey in web development.
 - **CSS3**
 - **SVG**
 - **YouTube Embed**
-- **Local Media Playback**
+
 
 ---
 
@@ -40,5 +40,3 @@ mozilla-splash/
 ├── styles.css       # Custom styles
 ├── img/
 │   └── firefox.svg  # Official Firefox logo
-└── videos/
-    └── mozilla.mp4  # Local video file
